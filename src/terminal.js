@@ -38,6 +38,16 @@ const PROJECTS = {
     url: 'https://github.com/Rudrasamadhiya/expo-launch-video',
     lines: ['Agent records your live app and cuts a 1080p launch video.', 'promptable studio · in-browser MP4 render · no After Effects'],
   },
+  onepeek: {
+    title: 'onepeek',
+    url: 'https://github.com/Rudrasamadhiya/onepeek',
+    lines: [
+      'Turn any React Native / Expo app into one HTML file anyone can tap through.',
+      'real screens + animations + recorded data · no APK, TestFlight or Expo Go',
+      'Babel route-map · Metro → react-native-web · packed to one offline file',
+      'npm: `npx onepeek` · live demo + 1-min video at rudrasamadhiya.github.io/onepeek',
+    ],
+  },
   flowlink: { title: 'FlowLink', url: 'https://github.com/Rudrasamadhiya', lines: ['Knowledge platform with enterprise RBAC — HackXios 2K25, Team DRONA.'] },
   pos: { title: 'Multi-Store POS', url: 'https://possystem-pvup.onrender.com/', lines: ['Pure-Java multi-tenant POS. Transactional billing, PBKDF2, CSV/Postgres.'] },
 };
@@ -100,7 +110,7 @@ export function initTerminal({ scrollTo, onSudoHire } = {}) {
         '-----------------------',
         '<span class="t-red">OS</span>: CSE (Data Science)',
         '<span class="t-red">Shell</span>: rudra-sh 1.0',
-        '<span class="t-red">Packages</span>: 3 (npm)',
+        '<span class="t-red">Packages</span>: 4 (npm)',
         '<span class="t-red">Products</span>: PrepSharp, Instant Kirana',
         '<span class="t-red">Languages</span>: TS, Java, Kotlin, C++, Python',
         '<span class="t-red">Uptime</span>: shipping since 2025',

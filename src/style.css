@@ -264,6 +264,10 @@ body.menu-open .menu__links a { opacity: 1; transform: none; }
 .project--kirana { grid-column: span 5; }
 .project--flow { grid-column: span 5; }
 .project--pos { grid-column: span 7; }
+.project--onepeek { grid-column: span 12; }
+.project--onepeek .project__nums b { color: #ff6b3d; }
+.project--onepeek:hover, .project--onepeek.is-focus { border-color: rgba(255,107,61,0.4); }
+.project--onepeek::after { background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgba(255,107,61,0.1), transparent 45%); }
 .project__glow { display: none; }
 .project::after { content: ""; position: absolute; inset: 0; pointer-events: none;
   background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(220,47,47,0.09), transparent 45%); opacity: 0; transition: opacity 0.4s; }
